@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+    <head>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<h2>Submitted Data</h2>
+
+<p>Name: {{ first }} {{ last }}</p>
+<p>Email: {{ email }}</p>
+<p>Phone: {{ phone }}</p>
+<p>Company: {{ company }}</p>
+<p>Website: {{ website }}</p>
+
+<p>Services:</p>
+<ul>
+    {% for s in services %}
+        <li>{{ s }}</li>
+    {% endfor %}
+</ul>
+
+</body>
+</html>

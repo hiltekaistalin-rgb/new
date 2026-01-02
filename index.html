@@ -1,0 +1,28 @@
+<head>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<form action="/submit" method="post">
+
+    <label>Name*</label><br>
+    <input type="text" name="first" placeholder="First" required>
+    <input type="text" name="last" placeholder="Last" required><br><br>
+
+    <label>Email</label><br>
+    <input type="email" name="email"><br><br>
+
+    <label>Phone*</label><br>
+    <input type="text" name="phone" required><br><br>
+
+    <label>Company*</label><br>
+    <input type="text" name="company" required><br><br>
+
+    <label>Website</label><br>
+    <input type="text" name="website"><br><br>
+
+    <label>Services</label><br>
+    <input type="checkbox" name="services" value="Social Media"> Social Media<br>
+    <input type="checkbox" name="services" value="Photography"> Photography<br>
+    <input type="checkbox" name="services" value="Website Design"> Website Design<br><br>
+
+    <button type="submit">Submit</button>
+</form>
